@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuzeyaricilikyigilca.com.tr/sitemap.xml
